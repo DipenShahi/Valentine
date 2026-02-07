@@ -1,0 +1,152 @@
+body {
+margin: 0;
+font-family: 'Poppins', sans-serif;
+background: linear-gradient(135deg, #ffd6ec, #ffe8c7, #d7f0ff);
+overflow-x: hidden;
+}
+
+
+.container {
+text-align: center;
+padding: 50px 20px;
+max-width: 1000px;
+margin: auto;
+background: rgba(255, 255, 255, 0.9);
+border-radius: 20px;
+box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+margin-top: 20px;
+}
+
+
+.title {
+font-size: clamp(2rem, 5vw, 3rem);
+color: #ff4d8d;
+}
+
+
+.message {
+font-size: 1.2rem;
+color: #333;
+line-height: 1.8;
+font-style: italic;
+}
+
+
+.countdown {
+font-size: 1.4rem;
+margin: 20px 0;
+color: #ff4d8d;
+}
+
+
+.gallery {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+gap: 12px;
+}
+
+
+.gallery img, .gallery video {
+width: 100%;
+border-radius: 16px;
+box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+
+.open-letter {
+padding: 14px 28px;
+border: none;
+border-radius: 35px;
+background: linear-gradient(45deg, #ff4d8d, #ff6b9d);
+color: white;
+font-size: 1.1rem;
+cursor: pointer;
+margin-top: 30px;
+font-weight: bold;
+box-shadow: 0 4px 10px rgba(255, 77, 141, 0.3);
+transition: all 0.3s ease;
+}
+
+.open-letter:hover {
+transform: translateY(-2px);
+box-shadow: 0 6px 15px rgba(255, 77, 141, 0.4);
+}
+
+
+.letter {
+display: none;
+background: linear-gradient(135deg, #fff5f7, #ffeef2);
+padding: 30px;
+margin-top: 30px;
+border-radius: 25px;
+box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+text-align: left;
+border: 2px solid #ff4d8d;
+}
+
+
+.question {
+text-align: center;
+margin-top: 20px;
+}
+
+
+.question button {
+margin: 8px;
+padding: 12px 20px;
+border: none;
+border-radius: 25px;
+cursor: pointer;
+background: linear-gradient(45deg, #ff4d8d, #ff6b9d);
+color: white;
+font-weight: bold;
+box-shadow: 0 4px 10px rgba(255, 77, 141, 0.3);
+transition: all 0.3s ease;
+}
+
+.question button:hover {
+transform: translateY(-2px);
+box-shadow: 0 6px 15px rgba(255, 77, 141, 0.4);
+}
+
+
+.response {
+margin-top: 16px;
+font-weight: bold;
+color: #ff4d8d;
+text-align: center;
+}
+
+.music-btn {
+margin-top: 20px;
+padding: 12px 24px;
+border-radius: 25px;
+border: none;
+background: linear-gradient(45deg, #333, #555);
+color: white;
+cursor: pointer;
+font-weight: bold;
+box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+transition: all 0.3s ease;
+}
+
+.music-btn:hover {
+transform: translateY(-2px);
+box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+
+
+.hearts span, .flowers span {
+position: fixed;
+bottom: -20px;
+font-size: 20px;
+animation: floatUp 8s linear infinite;
+}
+
+
+@keyframes floatUp {
+to {
+transform: translateY(-110vh);
+opacity: 0;
+}
+}
